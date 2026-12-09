@@ -1,0 +1,340 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Sans+Condensed&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fira+Sans+Condensed&family=Pacifico&family=Rubik+Doodle+Shadow&family=Rubik+Glitch&family=Rubik+Scribble&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Fira Sans Condensed', sans-serif;
+    color: rgb(211, 211, 211);
+}
+body{
+    background-color: #2c3e50;
+    height: auto;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+/*------------------------------- navbar Starts--------------------------------------------*/
+nav{
+    display: flex;
+    justify-content: center;
+    height: 70px;
+    width: 100vw;
+    background-color: #34495e;
+}
+
+.logo{
+    width: 20%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+.logo p a{
+    text-decoration: none;
+    font-size: 35px;
+    font-family: Pacifico;
+}
+
+.navbar{
+    width: 60%;
+    height: 70px;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+}
+.navbar ul{
+    display: flex;
+    line-height: 40px;
+    align-items: center;
+    position: absolute;
+    margin-right: 20px;
+    
+}
+.navbar ul li{
+    list-style-type: none;
+    text-align: center;
+    width: 100px;
+    position: relative;
+    
+}
+.navbar ul li a{
+    padding: 9px;
+    font-size: 16px;
+    text-decoration: none;
+    /* transition: ease-out; */
+}
+.navbar ul li a::after{
+    content: "";
+    position: absolute;
+    background-color: #00f1c1;
+    height: 2px;
+    width: 0;
+    left: 8px;
+    bottom: 5px;
+    box-shadow: 0 0 0px #00f1c1;
+    transition: 0.3s;
+}
+.navbar ul li a:hover::after{
+    box-shadow: 0 0 5px #00f1c1;
+    width: 80%;
+}
+.navbar ul li a:hover{
+    color: #00f1c1;
+}
+.dropdown{
+    flex-direction: column;
+    justify-content: center;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.8s opacity ease-in-out;
+    background-color: #34495e;
+    padding-bottom: 10px;
+    border-radius: 5px;
+}
+.navbar ul li:hover ul.dropdown{
+    opacity: 1;
+    visibility: visible;
+}
+.dropdown li{
+    position: absolute;
+    line-height: 37px;
+}
+.dropdown2{
+    position: relatives;
+    top: 0px;
+    left: 85px;
+    display: flex;
+    flex-direction: column;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.8s opacity ease-in-out;
+    background-color: #34495e;
+    padding: 10px 5px;
+    border-radius: 5px;
+}
+.dropdown li:hover ul.dropdown2{
+    opacity: 1;
+    visibility: visible;
+}
+ul.dropdown li:nth-child(3) ul.dropdown2 li{
+    width: 100px;
+
+}
+
+
+.acc{
+    width: 20%;
+    height: 100%;
+    text-align: end;
+    display: flex;
+    padding: 10px 0px;
+}
+.acc li{
+    position: relative;
+    /* top: 15px; */
+    right: 20px;
+    left: 100px;
+    list-style-type: none;
+    text-align: end;
+    width: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+}
+.acc li a{
+    padding: 8px 8px 8px 5px;
+    font-size: 18px;
+    text-decoration: none;
+}
+.acc li i{
+    padding: 8px 0px 8px 8px;
+    font-size: 20px;
+}
+.acc li:hover{
+    display: flex;
+    border: 2px solid #00f1c1;
+    border-radius: 5px;
+    box-shadow: 0 0 5px #00f1c1;
+}
+.acc li:hover a,.acc li:hover i{
+    color: #00f1c1;
+}
+/* ------------------------------- navbar Ends-------------------------------------------- */
+
+.gif{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+}
+.gif img{
+    height: 100%;
+    width: 90%;
+}
+
+.heading{
+    /* margin-top: 40px; */
+    width: 100vw;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.heading h1{
+    font-size: 50px;
+}
+/* ------------------------------ Cards Starts--------------------------------------- */
+.cards_section{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.card{
+    height: 80%;
+    width: 25%;
+    border-radius: 15px;
+}
+.card_inner{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: 100%;
+    border-radius: 15px;
+    background-color: #4e6d8b;
+    box-shadow: 0 0 30px #000000;
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    transition: transform 1s;
+    transform-style: preserve-3d;
+    cursor: pointer;
+}
+.card:not(:last-child){
+    margin-right: 40px;
+}
+.front,.back{
+    height: 100%;
+    width: 90%;
+    border-radius: 15px;
+    position: absolute;
+    backface-visibility: hidden;
+}
+.front img{
+    width: 100%;
+    height: 80%;
+    margin-top: 10px;
+}
+.back{
+    padding: 60px 50px;
+    background-color: #4e6d8b;
+    transform: rotateY(180deg);
+    text-align: left;
+}
+.back h2{
+    font-size: 30px;
+}
+.back p{
+    line-height: 10px;
+    font-size: small;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.back a{
+    padding: 5px;
+    text-decoration: none;
+    margin-left: 48px;
+    line-height: 80px;
+}
+.back a:hover{
+    border: 2px solid #00f1c1;
+    color: #00f1c1;
+    border-radius: 5px;
+    box-shadow: 0 0 5px #00f1c1;
+}
+.card:hover .card_inner{
+    transform: rotateY(180deg);
+}
+/* ------------------------------ Cards Ends--------------------------------------- */
+
+
+/* ------------------------------- Brand Scroll Starts-------------------------------------------- */
+.scontainer{
+    background-color: #34495e;
+    overflow: hidden;
+    width: 100vw;
+    height: 300px;
+    box-shadow: 0 0 10px #000000;
+}
+.scroll{
+    display: flex;
+    width: calc(450px * 18);
+    height: 300px;
+    animation: scroll 40s linear infinite;
+}
+@keyframes scroll{
+    0%{
+        transform: translateX(0);
+    }
+    100%{
+        transform: translateX(calc(-450px * 9));
+    }
+}
+.scroll_img img{
+    margin-right: 50px;
+    width: 450px;
+    height: 300px;
+    cursor: pointer;
+}
+/* ------------------------------- Brand Scroll Ends-------------------------------------------- */
+
+/* ------------------------------- Footer Starts-------------------------------------------- */
+footer{
+    width: 100vw;
+    height: 300px;
+    padding: 30px 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* box-shadow: 0 0 10px #000000; */
+}
+.part1, .part2, .part3{
+    width: 30%;
+    height: 100%;
+    padding: 28px 50px;
+}
+.part2 , .part3{
+    border-left: 3px solid silver;
+}
+.part1 a,.part2 a{
+    padding: 10px;
+    text-decoration: none;
+    line-height: 40px;
+}
+.part1 a:hover,.part2 a:hover{
+    color: #00f1c1;
+    border: 2px solid #00f1c1;
+    border-radius: 5px;
+    box-shadow: 0 0 5px #00f1c1;
+}
+.pay{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.pay img{
+    cursor: pointer;
+    margin: 10px 10px;
+    width: 50px;
+    height: 30px;
+    border-radius: 5px;
+}
+/* ------------------------------- Footer Ends-------------------------------------------- */

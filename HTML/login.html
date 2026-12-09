@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="../CSS/login.css">
+    <link rel="stylesheet" href="../CSS/home.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Sans+Condensed&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav>
+        <div class="logo">
+            <p>
+                <a href="Home.html">TechBurn</a>
+            </p>
+        </div>
+        <div class="navbar">
+            <ul>
+                <li><a href="/HTML/Home.html">Home</a></li>
+                <li><a href="#">Brands</a>
+                    <ul class="dropdown">
+                        <li><a href="apple.html">Apple</a></li>
+                        <li><a href="samsung.html">Samsung</a></li>
+                        <li><a href="realme.html">Realme</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">Filters</a>
+                    <ul class="dropdown">
+                        <li><a href="#">Ram</a>
+                            <ul class="dropdown2">
+                                <li><a href="ram/ram4.html">4gb</a></li>
+                                <li><a href="ram/ram6.html">6gb</a></li>
+                                <li><a href="ram/ram8.html">8gb</a></li>
+                                <li><a href="ram/ram12.html">12gb</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="#">Storage</a>
+                            <ul class="dropdown2">
+                                <li><a href="storage/64gb.html">64gb</a></li>
+                                <li><a href="storage/128gb.html">128gb</a></li>
+                                <li><a href="storage/256gb.html">256gb</a></li>
+                                <li><a href="storage/512gb.html">512gb</a></li>
+                                <li><a href="storage/1tb.html">1Tb</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="#">Price</a>
+                            <ul class="dropdown2">
+                                <li><a href="price/0to500.html">$0-$499</a></li>
+                                <li><a href="price/500to1000.html">$500-$999</a></li>
+                                <li><a href="price/1000to1500.html">$1000-$1499</a></li>
+                                <li><a href="price/1500to2000.html">$1500-$1999</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li><a href="aboutus.html">About Us</a></li>
+                <li><a href="contactus.html">Contact US</a></li>
+            </ul>
+        </div>
+        <div class="acc">
+            <li>
+                <i class="fa-solid fa-right-to-bracket"></i>
+                <a href="login.html">Login</a>
+            </li>
+        </div>
+    </nav>
+    
+    <div class="box">
+        <h1>LOGIN</h1>
+        <div class="profile">
+            <i class="fa-regular fa-user"></i>
+        </div>
+        <form action="login">
+            <input type="text" placeholder="Username" name="login">
+            <br>
+            <br>
+            <input type="password" placeholder="Password" name="login">
+        </form>
+        <div class="part11">
+            <div class="check">
+            <input type="checkbox">
+            <label for="">Remember Me</label>
+            </div>
+            <div class="forget">
+            <a href="">Forget Password?</a>
+            </div>
+        </div>
+        <button type="reset" name="login" form="login">Login</button>
+        <p>Not Registred? <a href="signup.html">Create an account!</a></p>
+    </div>
+     <!------------------------------- Footer Starts-------------------------------------------->
+     <footer style="margin-top: 30px;">
+        <div class="part1">
+            <h2 style="text-decoration: underline; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;">Infromation</h2><br>
+            <a href="aboutus.html">About Us</a><br>
+            <a href="#">Delivery Info</a><br>
+            <a href="#">FAQ's</a><br>
+        </div>
+        <div class="part2">
+            <h2 style="text-decoration: underline; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;">Customer service</h2><br>
+            <a href="login.html">Sign In</a><br>
+            <a href="contactus.html">Contact Us</a><br>
+            <a href="signup.html">Sign Up</a><br>
+        </div>
+        <div class="part3">
+            <h2 style="text-decoration: underline; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;text-align: center;">We Accept</h2><br>
+            <div class="pay">
+                <img src="../images/amazonpay.png" alt="">
+                <img src="../images/applepay.png" alt="">
+                <img src="../images/googlepay.png" alt="">
+            </div>
+            <div class="pay">
+                <img src="../images/visacard.png" alt="">
+                <img src="../images/paypal.png" alt="">
+                <img src="../images/mastercard.png" alt="">
+            </div>
+            <div class="pay">
+                <img src="../images/cod.png" alt="">
+            </div>
+        </div>
+    </footer>
+    <!------------------------------- Footer Ends-------------------------------------------->
+</body>
+</html> 
